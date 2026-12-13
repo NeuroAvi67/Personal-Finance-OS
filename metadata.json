@@ -1,0 +1,6 @@
+{
+  "name": "My Finance OS",
+  "description": "Take Control of Every Rupee. Private, offline-first personal finance operating system in INR powered by IndexedDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
